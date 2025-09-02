@@ -1,0 +1,9 @@
+# Archivos temporales de Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+*.db
+*.opendb
+*.vsidx
